@@ -13,9 +13,9 @@ Solido partner di stakeholder di prodotto, ingegneria e direzione, con esperienz
 ## Competenze principali
 
 - **Machine Learning & Vision**: Deep Learning, Computer Vision, OCR, Object Detection, Imaging Medico 3D, Radar Classification
-- **Produzione & Ingegneria**: Python, C/C++, TensorFlow, Keras, OpenCV, SQL, Docker, Linux, Git, GitLab CI/CD, Google Cloud (GCP), ETL Pipelines
+- **Produzione & Ingegneria**: Python, C/C++, TensorFlow, Keras, PyTorch, OpenCV, SQL, Docker, Linux, Git, GitLab CI/CD, Google Cloud (GCP), ETL Pipelines
 - **Ottimizzazione & Delivery**: Quantization, Pruning, Real-time Inference, Model Compression, KPI Analytics, Stakeholder Management
-- **Conoscenza di base**: PyTorch
+- **AI generativa & Agentic Coding**: Claude Code, agenti e strumenti basati su LLM per sviluppo, analisi e test
 
 ## Esperienza professionale
 

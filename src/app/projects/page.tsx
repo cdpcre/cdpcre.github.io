@@ -46,6 +46,7 @@ interface SerializedProject {
   linkLabel: string | null;
   tech: string[];
   size: string | null;
+  personal: boolean;
   commits: GitHubCommit[];
 }
 
@@ -76,6 +77,7 @@ export default async function ProjectsListing() {
       linkLabel: typeof p.meta.linkLabel === "string" ? p.meta.linkLabel : null,
       tech: Array.isArray(p.meta.tech) ? (p.meta.tech as string[]) : [],
       size: typeof p.meta.size === "string" ? p.meta.size : null,
+      personal: p.meta.category === "personal",
       commits: commitsMap.get(p.slug) ?? [],
     }));
 

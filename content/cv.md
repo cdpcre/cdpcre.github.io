@@ -13,9 +13,9 @@ Strong partner to product, engineering and executive stakeholders, translating m
 ## Core Skills
 
 - **Machine Learning & Vision**: Deep Learning, Computer Vision, OCR, Object Detection, 3D Medical Imaging, Radar Classification
-- **Production & Engineering**: Python, C/C++, TensorFlow, Keras, OpenCV, SQL, Docker, Linux, Git, GitLab CI/CD, Google Cloud (GCP), ETL Pipelines
+- **Production & Engineering**: Python, C/C++, TensorFlow, Keras, PyTorch, OpenCV, SQL, Docker, Linux, Git, GitLab CI/CD, Google Cloud (GCP), ETL Pipelines
 - **Optimization & Delivery**: Quantization, Pruning, Real-time Inference, Model Compression, KPI Analytics, Stakeholder Management
-- **Familiar with**: PyTorch
+- **Generative AI & Agentic Coding**: Claude Code, LLM-based Agents and Tools for development, analysis and testing
 
 ## Professional Experience
 

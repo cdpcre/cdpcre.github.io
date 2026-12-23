@@ -20,6 +20,7 @@ interface Project {
   linkLabel: string | null;
   tech: string[];
   size: string | null;
+  personal: boolean;
   commits: GitHubCommit[];
 }
 
@@ -39,6 +40,11 @@ export function ProjectsClient({
     projectsEn.map((p) => [p.slug, p.commits])
   );
 
+  const sections = [
+    { title: s.workProjects, projects: projects.filter((p) => !p.personal) },
+    { title: s.personalProjects, projects: projects.filter((p) => p.personal) },
+  ].filter((section) => section.projects.length > 0);
+
   if (projects.length === 0) {
     return (
       <div className="max-w-4xl mx-auto px-4 sm:px-6 py-16">
@@ -54,95 +60,104 @@ export function ProjectsClient({
       <p className="text-sm text-muted-foreground mb-8 font-mono">
         {s.projectsIntro}
       </p>
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        {projects.map((project) => {
-          const commits = commitsMap.get(project.slug) ?? [];
-          const titleHref = project.github ?? project.link;
+      <div className="space-y-12">
+        {sections.map((section) => (
+          <section key={section.title}>
+            <h2 className="font-mono text-sm font-bold uppercase tracking-[0.12em] text-foreground border-b-2 border-border pb-2 mb-5">
+              {section.title}
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {section.projects.map((project) => {
+                const commits = commitsMap.get(project.slug) ?? [];
+                const titleHref = project.github ?? project.link;
 
-          return (
-            <div
-              key={project.slug}
-              className="card-subtle rounded-lg p-5 flex flex-col"
-            >
-              <h2 className="font-mono font-semibold text-lg">
-                {titleHref ? (
-                  <a
-                    href={titleHref}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-foreground hover:text-primary transition-colors"
+                return (
+                  <div
+                    key={project.slug}
+                    className="card-subtle rounded-lg p-5 flex flex-col"
                   >
-                    {project.title}
-                  </a>
-                ) : (
-                  project.title
-                )}
-              </h2>
-              {project.description && (
-                <p className="mt-2 text-muted-foreground text-sm">
-                  {project.description}
-                </p>
-              )}
-              {project.tech.length > 0 && (
-                <div className="mt-3 flex flex-wrap gap-2">
-                  {project.tech.map((t) => (
-                    <span
-                      key={t}
-                      className="text-xs font-mono text-accent-warm"
-                    >
-                      {t}
-                    </span>
-                  ))}
-                </div>
-              )}
-              {commits.length > 0 && (
-                <div className="mt-3 space-y-1.5">
-                  <p className="text-xs font-mono text-muted-foreground">
-                    {s.latestCommits}
-                  </p>
-                  {commits.map((c) => (
-                    <a
-                      key={c.sha}
-                      href={c.html_url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="block text-xs font-mono text-muted-foreground hover:text-primary transition-colors truncate"
-                    >
-                      <span className="text-accent-warm">
-                        {c.sha.slice(0, 7)}
-                      </span>{" "}
-                      {c.commit.message.split("\n")[0]}
-                    </a>
-                  ))}
-                </div>
-              )}
-              {(project.github || project.link) && (
-                <div className="mt-auto pt-4 flex gap-4 text-sm font-mono">
-                  {project.github && (
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-primary hover:underline"
-                    >
-                      GitHub →
-                    </a>
-                  )}
-                  {project.link && (
-                    <a
-                      href={project.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-primary hover:underline"
-                    >
-                      {project.linkLabel ?? s.viewProject}
-                    </a>
-                  )}
-                </div>
-              )}
+                    <h3 className="font-mono font-semibold text-lg">
+                      {titleHref ? (
+                        <a
+                          href={titleHref}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-foreground hover:text-primary transition-colors"
+                        >
+                          {project.title}
+                        </a>
+                      ) : (
+                        project.title
+                      )}
+                    </h3>
+                    {project.description && (
+                      <p className="mt-2 text-muted-foreground text-sm">
+                        {project.description}
+                      </p>
+                    )}
+                    {project.tech.length > 0 && (
+                      <div className="mt-3 flex flex-wrap gap-2">
+                        {project.tech.map((t) => (
+                          <span
+                            key={t}
+                            className="text-xs font-mono text-accent-warm"
+                          >
+                            {t}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+                    {commits.length > 0 && (
+                      <div className="mt-3 space-y-1.5">
+                        <p className="text-xs font-mono text-muted-foreground">
+                          {s.latestCommits}
+                        </p>
+                        {commits.map((c) => (
+                          <a
+                            key={c.sha}
+                            href={c.html_url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="block text-xs font-mono text-muted-foreground hover:text-primary transition-colors truncate"
+                          >
+                            <span className="text-accent-warm">
+                              {c.sha.slice(0, 7)}
+                            </span>{" "}
+                            {c.commit.message.split("\n")[0]}
+                          </a>
+                        ))}
+                      </div>
+                    )}
+                    {(project.github || project.link) && (
+                      <div className="mt-auto pt-4 flex gap-4 text-sm font-mono">
+                        {project.github && (
+                          <a
+                            href={project.github}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-primary hover:underline"
+                          >
+                            GitHub →
+                          </a>
+                        )}
+                        {project.link && (
+                          <a
+                            href={project.link}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-primary hover:underline"
+                          >
+                            {project.linkLabel ?? s.viewProject}
+                          </a>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
             </div>
-          );
-        })}
+          </section>
+        ))}
       </div>
     </div>
   );

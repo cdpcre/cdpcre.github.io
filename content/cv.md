@@ -13,18 +13,20 @@ Strong partner to product, engineering and executive stakeholders, translating m
 ## Core Skills
 
 - **Machine Learning & Vision**: Deep Learning, Computer Vision, OCR, Object Detection, 3D Medical Imaging, Radar Classification
-- **Production & Engineering**: Python, C/C++, TensorFlow, Keras, PyTorch, OpenCV, SQL, Docker, Linux, Git, ETL Pipelines
+- **Production & Engineering**: Python, C/C++, TensorFlow, Keras, OpenCV, SQL, Docker, Linux, Git, GitLab CI/CD, Google Cloud (GCP), ETL Pipelines
 - **Optimization & Delivery**: Quantization, Pruning, Real-time Inference, Model Compression, KPI Analytics, Stakeholder Management
+- **Familiar with**: PyTorch
 
 ## Professional Experience
 
-### Algorithm Engineer · Tattile Srl
+### Algorithm Engineer & Data Scientist · Tattile Srl
 *Road Surveillance · Sep 2024 – Present*
 
 - Defined AI requirements with product and engineering teams and translated business constraints into deployable specifications.
 - Designed and optimized embedded object detection and OCR models, reaching 40 fps on ARM with >95% accuracy.
 - Built an autofocus algorithm from scratch (−65% focusing time) and optimized CNNs with quantization/pruning (3× speedup, 98% accuracy retained).
-- *Skills: Python, TensorFlow, NumPy, OpenCV, C++.*
+- Use GitLab CI/CD pipelines with automated testing in day-to-day development.
+- *Skills: Python, TensorFlow, NumPy, OpenCV, C++, GitLab CI/CD.*
 
 ---
 
@@ -53,8 +55,9 @@ Strong partner to product, engineering and executive stakeholders, translating m
 
 - Led end-to-end deep learning pipelines for CT risk stratification on 3D medical imaging workflows.
 - Implemented a 3D-CNN handling 512×512×200 voxel volumes with patch-based strategies under constrained GPU memory.
+- Trained deep learning models on Google Cloud Platform (GCP).
 - Published multimodal imaging+clinical research with AUC 0.81 and translated outputs into actionable clinical decisions.
-- *Skills: Python, Keras, Scikit-learn, SimpleITK, Pandas, SQL.*
+- *Skills: Python, Keras, Scikit-learn, SimpleITK, Pandas, SQL, GCP.*
 
 ---
 
@@ -76,7 +79,7 @@ Strong partner to product, engineering and executive stakeholders, translating m
 
 ## Languages
 
-- Italian (native), English (fluent), German (A1+, improving)
+- Italian (native), English (fluent), German (A2+)
 
 ## Activities
 

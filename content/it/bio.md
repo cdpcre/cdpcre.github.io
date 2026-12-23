@@ -4,7 +4,7 @@ title: "Su Crescenzo"
 
 ## Profilo
 
-Sono **Crescenzo De Palma**, **ingegnere algoritmico** nel campo della **computer vision**, del **deep learning** e della **data science**. Progetto sistemi di visione pensati per funzionare nel mondo reale: veloci, su hardware con risorse limitate e abbastanza affidabili da fare davvero la differenza.
+Sono **Crescenzo De Palma**, **Algorithm Engineer** e **Data Scientist**. Mi occupo di **computer vision** e **deep learning**. Progetto sistemi di visione pensati per funzionare nel mondo reale: veloci, su hardware con risorse limitate e abbastanza affidabili da fare davvero la differenza.
 
 ## Attualmente
 
@@ -28,4 +28,4 @@ Contattami, anche solo per scambiare due chiacchiere tecniche!
 
 ## Lingue
 
-Parlo **italiano** (madrelingua), **inglese** (livello professionale) e **tedesco** (A1+, improving).
+Parlo **italiano** (madrelingua), **inglese** (livello professionale) e **tedesco** (A2+).

@@ -4,7 +4,7 @@ title: "About Crescenzo"
 
 ## About
 
-I'm **Crescenzo De Palma**, an **Algorithm Engineer** working at the intersection of **computer vision, deep learning and data science**. I build vision systems that have to survive the real world: fast, on constrained hardware and reliable enough to actually matter.
+I'm **Crescenzo De Palma**, an **Algorithm Engineer** and **Data Scientist** working on **computer vision and deep learning**. I build vision systems that have to survive the real world: fast, on constrained hardware and reliable enough to actually matter.
 
 ## Currently
 
@@ -28,4 +28,4 @@ Reach out for a tech chat.
 
 ## Languages
 
-I speak **Italian** (native), **English** (professional) and **German** (A1+, improving).
+I speak **Italian** (native), **English** (professional) and **German** (A2+).

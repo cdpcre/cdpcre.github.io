@@ -1,6 +1,12 @@
 "use client";
 
-import { createContext, useContext, useEffect, useState, ReactNode } from "react";
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useSyncExternalStore,
+  ReactNode,
+} from "react";
 
 type Lang = "en" | "it";
 
@@ -9,22 +15,39 @@ const LanguageContext = createContext<{
   setLang: (lang: Lang) => void;
 }>({ lang: "en", setLang: () => {} });
 
+const listeners = new Set<() => void>();
+
+function subscribe(onChange: () => void) {
+  listeners.add(onChange);
+  window.addEventListener("storage", onChange);
+  return () => {
+    listeners.delete(onChange);
+    window.removeEventListener("storage", onChange);
+  };
+}
+
+function getLang(): Lang {
+  return localStorage.getItem("lang") === "it" ? "it" : "en";
+}
+
+// The exported HTML is in English, so crawlers and link previews can read it.
+function getServerLang(): Lang {
+  return "en";
+}
+
+function setLang(l: Lang) {
+  localStorage.setItem("lang", l);
+  listeners.forEach((notify) => notify());
+}
+
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [lang, setLangState] = useState<Lang>("en");
-  const [ready, setReady] = useState(false);
+  const lang = useSyncExternalStore(subscribe, getLang, getServerLang);
 
   useEffect(() => {
-    const stored = localStorage.getItem("lang");
-    if (stored === "it") setLangState("it");
-    setReady(true);
-  }, []);
-
-  const setLang = (l: Lang) => {
-    setLangState(l);
-    localStorage.setItem("lang", l);
-  };
-
-  if (!ready) return null;
+    document.documentElement.lang = lang;
+    // Set in layout.tsx to avoid a flash of English for Italian readers.
+    if (lang === getLang()) delete document.documentElement.dataset.langPending;
+  }, [lang]);
 
   return (
     <LanguageContext.Provider value={{ lang, setLang }}>

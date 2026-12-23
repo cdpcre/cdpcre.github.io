@@ -13,18 +13,20 @@ Solido partner di stakeholder di prodotto, ingegneria e direzione, con esperienz
 ## Competenze principali
 
 - **Machine Learning & Vision**: Deep Learning, Computer Vision, OCR, Object Detection, Imaging Medico 3D, Radar Classification
-- **Produzione & Ingegneria**: Python, C/C++, TensorFlow, Keras, PyTorch, OpenCV, SQL, Docker, Linux, Git, ETL Pipelines
+- **Produzione & Ingegneria**: Python, C/C++, TensorFlow, Keras, OpenCV, SQL, Docker, Linux, Git, GitLab CI/CD, Google Cloud (GCP), ETL Pipelines
 - **Ottimizzazione & Delivery**: Quantization, Pruning, Real-time Inference, Model Compression, KPI Analytics, Stakeholder Management
+- **Conoscenza di base**: PyTorch
 
 ## Esperienza professionale
 
-### Algorithm Engineer · Tattile Srl
+### Algorithm Engineer & Data Scientist · Tattile Srl
 *Videosorveglianza stradale · Set 2024 – Presente*
 
-- Definito i requisiti AI con i team di prodotto e ingegneria e tradotto i vincoli di business in specifiche deployabili.
+- Definito i requisiti AI con i team di prodotto e ingegneria e tradotto i vincoli di business in specifiche deployable.
 - Progettato e ottimizzato modelli embedded di object detection e OCR, raggiungendo 40 fps su ARM con >95% di accuratezza.
 - Sviluppato da zero un algoritmo di autofocus (−65% tempo di messa a fuoco) e ottimizzato CNN con quantization/pruning (3× speedup, accuratezza mantenuta al 98%).
-- *Skills: Python, TensorFlow, NumPy, OpenCV, C++.*
+- Uso quotidiano di pipeline GitLab CI/CD con test automatici.
+- *Skills: Python, TensorFlow, NumPy, OpenCV, C++, GitLab CI/CD.*
 
 ---
 
@@ -53,8 +55,9 @@ Solido partner di stakeholder di prodotto, ingegneria e direzione, con esperienz
 
 - Guidato pipeline di deep learning end-to-end per la stratificazione del rischio su TC nell'imaging medico 3D.
 - Implementato una 3D-CNN per gestire volumi voxel 512×512×200 con strategie patch-based sotto vincoli di memoria GPU.
+- Addestrato modelli di deep learning su Google Cloud Platform (GCP).
 - Pubblicato ricerca multimodale imaging+clinico con AUC 0.81 e tradotto gli output in decisioni cliniche azionabili.
-- *Skills: Python, Keras, Scikit-learn, SimpleITK, Pandas, SQL.*
+- *Skills: Python, Keras, Scikit-learn, SimpleITK, Pandas, SQL, GCP.*
 
 ---
 
@@ -76,7 +79,7 @@ Solido partner di stakeholder di prodotto, ingegneria e direzione, con esperienz
 
 ## Lingue
 
-- Italiano (madrelingua), Inglese (fluente), Tedesco (A1+, improving)
+- Italiano (madrelingua), Inglese (fluente), Tedesco (A2+)
 
 ## Attività
 

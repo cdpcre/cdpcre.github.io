@@ -41,7 +41,7 @@ export function BlogPostClient({
             <time className="mt-2 block text-sm text-muted-foreground font-mono">
               {new Date(post.meta.date).toLocaleDateString(
                 lang === "it" ? "it-IT" : "en-US",
-                { year: "numeric", month: "long", day: "numeric" }
+                { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" }
               )}
             </time>
           )}

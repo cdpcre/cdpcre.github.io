@@ -4,6 +4,7 @@ import "./globals.css";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { LanguageProvider } from "@/lib/language";
+import { pageMetadata, role, siteName, siteUrl } from "@/lib/metadata";
 
 const outfit = Outfit({
   variable: "--font-outfit",
@@ -20,32 +21,15 @@ const caveat = Caveat({
   subsets: ["latin"],
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://cdpcre.github.io";
-
-const name = "Crescenzo De Palma";
-const role = "Algorithm Engineer";
 const description =
-  "Personal website of Crescenzo De Palma, algorithm engineer focused on computer vision, deep learning, and data science. Bio, projects, and notes.";
+  "Personal website of Crescenzo De Palma, algorithm engineer and data scientist focused on computer vision, deep learning, and data science. Bio, projects, and notes.";
 
 export const metadata: Metadata = {
+  ...pageMetadata({ title: `${siteName} — ${role}`, description, path: "/" }),
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${name} — ${role}`,
-    template: `%s — ${name}`,
-  },
-  description,
-  openGraph: {
-    type: "website",
-    locale: "en_US",
-    url: siteUrl,
-    siteName: name,
-    title: `${name} — ${role}`,
-    description,
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: `${name} — ${role}`,
-    description,
+    default: `${siteName} — ${role}`,
+    template: `%s — ${siteName}`,
   },
   robots: {
     index: true,
@@ -67,7 +51,7 @@ export default function RootLayout({
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){var t=localStorage.getItem('theme');var d=t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches);if(d)document.documentElement.classList.add('dark')})()`,
+            __html: `(function(){var t=localStorage.getItem('theme');var d=t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches);if(d)document.documentElement.classList.add('dark');if(localStorage.getItem('lang')==='it')document.documentElement.dataset.langPending=''})()`,
           }}
         />
       </head>

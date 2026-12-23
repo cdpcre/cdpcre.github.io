@@ -47,7 +47,7 @@ export function TagClient({
                     <time className="shrink-0 text-sm text-muted-foreground tabular-nums font-mono">
                       {new Date(post.meta.date).toLocaleDateString(
                         lang === "it" ? "it-IT" : "en-US",
-                        { year: "numeric", month: "short", day: "numeric" }
+                        { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" }
                       )}
                     </time>
                   )}

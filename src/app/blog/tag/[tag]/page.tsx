@@ -1,4 +1,5 @@
 import { getAllContent } from "@/lib/content";
+import { pageMetadata } from "@/lib/metadata";
 import { TagClient } from "./tag-client";
 
 // Required for static export (GitHub Pages).
@@ -24,7 +25,7 @@ export async function generateMetadata({
 }) {
   const { tag: rawTag } = await params;
   const tag = decodeURIComponent(rawTag);
-  return { title: `#${tag} — Blog` };
+  return pageMetadata({ title: `#${tag} — Blog`, path: `/blog/tag/${rawTag}/` });
 }
 
 export default async function TagPage({

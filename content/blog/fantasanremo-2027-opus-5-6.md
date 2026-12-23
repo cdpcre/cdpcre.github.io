@@ -2,6 +2,7 @@
 title: "Too competitive for FantaSanremo: how I brought data science into it"
 date: "2026-12-23"
 excerpt: "When the Sanremo 2027 line-up was announced, I reopened my app. A story about a passion, a model that didn't work and how I rebuilt it with Claude Opus 5.6."
+image: "/images/blog/fantasanremo-2027-opus-5-6/after-2027.png"
 tags: ["machine-learning", "ai", "claude"]
 ---
 
@@ -68,7 +69,7 @@ When you want to win, it's tempting to believe the best-looking number. To avoid
 
 The average is 0.34. But the variables were chosen after trying many of them on the same years: repeating the choice blind brings it down to **0.31**. That is the number I believe. It's a small edge and in 2023 it would have been close to nothing.
 
-Working with an agent takes the same discipline. Opus 5.6 wrote the code, but it had presented momentum to me as an almost certain signal. I asked for a broader analysis of past editions and that certainty disappeared: no single trait is statistically conclusive on its own.
+Working with an agent takes the same discipline. Opus 5.6 wrote the code and, after the first tests, treated momentum as an almost certain signal. I then asked for a broader analysis of past editions, covering 24 traits, and the verdict became more cautious: none is statistically conclusive on its own. Momentum stayed because it helps in blind tests.
 
 ## What I'm taking home
 

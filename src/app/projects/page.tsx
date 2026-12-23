@@ -1,10 +1,12 @@
 import { getAllContent } from "@/lib/content";
+import { pageMetadata } from "@/lib/metadata";
 import { ProjectsClient } from "./projects-client";
 
-export const metadata = {
-  title: "Projects — Crescenzo De Palma",
+export const metadata = pageMetadata({
+  title: "Projects",
   description: "Selected projects and work by Crescenzo De Palma.",
-};
+  path: "/projects/",
+});
 
 interface GitHubCommit {
   sha: string;

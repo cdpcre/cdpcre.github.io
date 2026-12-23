@@ -44,7 +44,7 @@ export function HomeClient({
             Crescenzo De Palma
           </h1>
           <p className="mt-1 text-muted-foreground">
-            Algorithm Engineer · Computer Vision & ML
+            Algorithm Engineer & Data Scientist · Computer Vision & ML
           </p>
           <p className="mt-1 text-sm text-muted-foreground">
             {lang === "it" ? "Milano, Italia" : "Milan, Italy"} ·{" "}

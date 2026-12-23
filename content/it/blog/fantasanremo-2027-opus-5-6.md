@@ -68,7 +68,7 @@ Quando vuoi vincere, la tentazione è credere al numero più bello. Per evitarlo
 
 La media è 0,34. Le variabili, però, sono state scelte dopo averne provate molte sugli stessi anni: ripetendo la scelta alla cieca si scende a **0,31**. È questo il numero a cui credo. È un vantaggio piccolo, e nel 2023 sarebbe stato quasi nullo.
 
-Anche lavorare con un agente richiede la stessa disciplina. Opus 5.6 ha scritto il codice, ma lo slancio me lo aveva presentato come un segnale quasi certo. Ho chiesto un'analisi più ampia sugli anni passati e quella certezza è sparita: nessun tratto, da solo, è statisticamente conclusivo.
+Anche lavorare con un agente richiede la stessa disciplina. Opus 5.6 ha scritto il codice e, dopo i primi test, considerava lo slancio un segnale quasi certo. Poi ho chiesto un'analisi più ampia sugli anni passati, con 24 tratti, e il giudizio è diventato più prudente: nessuno, da solo, è statisticamente conclusivo. Lo slancio è rimasto perché aiuta nelle prove alla cieca.
 
 ## Cosa mi porto a casa
 

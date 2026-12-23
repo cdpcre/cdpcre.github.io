@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { getContentBySlug, getAllContent } from "@/lib/content";
+import { pageMetadata } from "@/lib/metadata";
 import { BlogPostClient } from "./blog-post-client";
 
 // Required for static export (GitHub Pages).
@@ -18,10 +19,13 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = await getContentBySlug("blog", slug);
   if (!post) return { title: "Post Not Found" };
-  return {
-    title: `${post.meta.title} — Crescenzo De Palma`,
+  return pageMetadata({
+    title: post.meta.title,
     description: typeof post.meta.excerpt === "string" ? post.meta.excerpt : undefined,
-  };
+    path: `/blog/${slug}/`,
+    image: typeof post.meta.image === "string" ? post.meta.image : undefined,
+    type: "article",
+  });
 }
 
 export default async function BlogPost({

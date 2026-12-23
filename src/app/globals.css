@@ -255,3 +255,8 @@
   color: #2a2a2a;
   box-shadow: 2px 3px 14px rgb(0 0 0 / 0.35);
 }
+
+/* Hides the English HTML until the saved Italian choice is applied. */
+html[data-lang-pending] body {
+  visibility: hidden;
+}
